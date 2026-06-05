@@ -1,0 +1,10 @@
+{
+  "name": "monad-optimistic-concurrency-analyzer",
+  "version": "1.0.0",
+  "description": "Conflict simulation and analysis suite for Monad OCC engine tracking",
+  "main": "analyzeOccFriction.js",
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
